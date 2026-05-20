@@ -148,15 +148,15 @@ const Hero = () => {
 
       {/* 4 Overlapping Info Cards Section */}
       <div className="relative container mx-auto px-4 sm:px-6  z-30 -mt-16 sm:-mt-20 pb-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 h-auto md:h-[320px] bg-white border border-slate-200 rounded-2xl shadow-xl divide-y md:divide-y-0 md:divide-x divide-slate-100 overflow-hidden">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 h-auto lg:h-[300px] bg-slate-100 border border-slate-200 rounded-2xl shadow-xl gap-px overflow-hidden">
           {infoCards.map((card, index) => (
             <div
               key={index}
-              className="group relative p-6 sm:p-8 flex flex-col justify-center hover:bg-slate-50/70 transition-all duration-250 cursor-default"
+              className="group relative p-6 sm:p-8 flex flex-col justify-center bg-white hover:bg-slate-50/70 transition-all duration-250 cursor-default"
             >
               {/* Sleek premium animated top/left brand accent bar */}
-              <span className="absolute left-0 top-0 bottom-0 w-[4px] bg-brand-cyan scale-y-0 group-hover:scale-y-100 transition-transform duration-300 origin-top hidden md:block"></span>
-              <span className="absolute left-0 right-0 top-0 h-[4px] bg-brand-cyan scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left block md:hidden"></span>
+              <span className="absolute left-0 top-0 bottom-0 w-[4px] bg-brand-cyan scale-y-0 group-hover:scale-y-100 transition-transform duration-300 origin-top hidden sm:block"></span>
+              <span className="absolute left-0 right-0 top-0 h-[4px] bg-brand-cyan scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left block sm:hidden"></span>
 
               <h3 className="text-slate-900 font-extrabold text-[15px] sm:text-[16px] tracking-wide mb-3 leading-snug uppercase group-hover:translate-x-1 group-hover:text-brand-teal transition-all duration-300">
                 {card.title}

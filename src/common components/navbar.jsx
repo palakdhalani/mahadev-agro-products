@@ -52,7 +52,7 @@ export default function Navbar() {
             </a>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden md:flex items-center space-x-8">
+            <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
               <a
                 href="#"
                 className="text-[15px] font-semibold text-brand-teal hover:text-brand-cyan transition-all duration-250 relative py-1"
@@ -125,7 +125,7 @@ export default function Navbar() {
               </a>
             </nav>
 
-            <div className="hidden md:flex items-center">
+            <div className="hidden lg:flex items-center">
               {/* Divider */}
               <div className="h-6 w-px bg-slate-200 mr-6"></div>
 
@@ -159,7 +159,7 @@ export default function Navbar() {
             </div>
 
             {/* Mobile Hamburguer Trigger */}
-            <div className="flex md:hidden items-center">
+            <div className="flex lg:hidden items-center">
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className="p-2 rounded-lg text-slate-600 hover:text-black hover:bg-slate-50 transition-colors duration-200 select-none cursor-pointer"
@@ -182,14 +182,14 @@ export default function Navbar() {
       {/* Mobile Navigation Drawer Overlay */}
       {isMobileMenuOpen && (
         <div
-          className="fixed inset-0 z-[9998] bg-slate-900/40 backdrop-blur-xs md:hidden transition-opacity duration-300"
+          className="fixed inset-0 z-[9998] bg-slate-900/40 backdrop-blur-xs lg:hidden transition-opacity duration-300"
           onClick={() => setIsMobileMenuOpen(false)}
         />
       )}
 
       {/* Mobile Navigation Drawer */}
       <div
-        className={`fixed top-0 right-0 bottom-0 z-[9999] w-80 max-w-sm bg-white shadow-2xl p-6 md:hidden transform transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 right-0 bottom-0 z-[9999] w-80 max-w-sm bg-white shadow-2xl p-6 lg:hidden transform transition-transform duration-300 ease-in-out ${
           isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >

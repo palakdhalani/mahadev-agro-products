@@ -368,26 +368,7 @@ const Footer = () => {
                 </span>
               </div>
             </div>
-
-            {/* Header 2 */}
-            <h3 className="text-[#0E4F73] font-sans font-black text-[24px] sm:text-[27px] tracking-wide mb-6 uppercase">
-              Website Visitors
-            </h3>
-
-            {/* Visitors Counter Odometer */}
-            <div className="flex items-center gap-2 mt-1">
-              {visitorCount.split("").map((digit, idx) => (
-                <span
-                  key={idx}
-                  className="bg-gradient-to-b from-[#333] to-[#151515] text-white px-2.5 py-1.5 sm:px-4.5 sm:py-3 rounded-md sm:rounded-lg font-mono font-black text-lg sm:text-[25px] tracking-widest shadow-[inset_0_2.5px_5px_rgba(0,0,0,0.7)] border border-neutral-800 select-none"
-                >
-                  {digit}
-                </span>
-              ))}
-            </div>
-
           </div>
-
         </div>
       </div>
 
