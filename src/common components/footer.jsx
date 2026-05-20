@@ -409,26 +409,6 @@ const Footer = () => {
               </a>
             </div>
 
-            {/* Sub-Footer Brand Socials */}
-            <div className="flex items-center gap-4">
-              {[
-                { label: "Google", icon: "G" },
-                { label: "Facebook", icon: "f" },
-                { label: "Instagram", icon: "📸" },
-                { label: "LinkedIn", icon: "in" },
-                { label: "Twitter", icon: "🐦" },
-                { label: "YouTube", icon: "▶" }
-              ].map((soc, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-12 h-12 rounded-full bg-white/5 hover:bg-[#00AEEF] text-white/65 hover:text-white flex items-center justify-center text-base font-semibold font-sans transition-all duration-300 hover:scale-110 active:scale-95 border border-white/5 hover:border-transparent"
-                  aria-label={soc.label}
-                >
-                  {soc.icon}
-                </a>
-              ))}
-            </div>
 
           </div>
         </div>

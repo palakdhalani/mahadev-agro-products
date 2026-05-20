@@ -180,14 +180,14 @@ export default function Navbar() {
       {/* Mobile Navigation Drawer Overlay */}
       {isMobileMenuOpen && (
         <div
-          className="fixed inset-0 z-40 bg-slate-900/40 backdrop-blur-xs md:hidden transition-opacity duration-300"
+          className="fixed inset-0 z-[90] bg-slate-900/40 backdrop-blur-xs md:hidden transition-opacity duration-300"
           onClick={() => setIsMobileMenuOpen(false)}
         />
       )}
 
       {/* Mobile Navigation Drawer */}
       <div
-        className={`fixed top-0 right-0 bottom-0 z-50 w-80 max-w-sm bg-white shadow-2xl p-6 md:hidden transform transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 right-0 bottom-0 z-[100] w-80 max-w-sm bg-white shadow-2xl p-6 md:hidden transform transition-transform duration-300 ease-in-out ${
           isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >

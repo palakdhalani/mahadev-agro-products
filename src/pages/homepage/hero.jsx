@@ -98,8 +98,8 @@ const Hero = () => {
               animation: slideTextUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
             }
           `}</style>
-          <div className="bg-white border-2 border-brand-cyan px-10 py-3.5 rounded-full shadow-2xl transform hover:scale-105 hover:border-brand-teal transition-all duration-300 pointer-events-auto animate-slide-text">
-            <span className="text-brand-teal text-[14px] sm:text-[15px] font-black tracking-[0.2em] uppercase">
+          <div className="bg-white border-2 border-brand-cyan px-6 py-2.5 sm:px-10 sm:py-3.5 rounded-full shadow-2xl transform hover:scale-105 hover:border-brand-teal transition-all duration-300 pointer-events-auto animate-slide-text">
+            <span className="text-brand-teal text-[12px] sm:text-[15px] font-black tracking-[0.2em] uppercase">
               {slides[activeSlide].label}
             </span>
           </div>
@@ -111,10 +111,10 @@ const Hero = () => {
         {/* Symmetrical Left Navigator Arrow */}
         <button
           onClick={handlePrev}
-          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white hover:bg-brand-cyan hover:text-white border border-slate-200 hover:border-brand-cyan shadow-lg rounded-full flex items-center justify-center text-brand-teal active:scale-90 transition-all duration-200 cursor-pointer select-none"
+          className="absolute left-2 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 bg-white hover:bg-brand-cyan hover:text-white border border-slate-200 hover:border-brand-cyan shadow-lg rounded-full flex items-center justify-center text-brand-teal active:scale-90 transition-all duration-200 cursor-pointer select-none"
           aria-label="Previous slide"
         >
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M15 19l-7-7 7-7" />
           </svg>
         </button>
@@ -122,10 +122,10 @@ const Hero = () => {
         {/* Symmetrical Right Navigator Arrow */}
         <button
           onClick={handleNext}
-          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white hover:bg-brand-cyan hover:text-white border border-slate-200 hover:border-brand-cyan shadow-lg rounded-full flex items-center justify-center text-brand-teal active:scale-90 transition-all duration-200 cursor-pointer select-none"
+          className="absolute right-2 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 bg-white hover:bg-brand-cyan hover:text-white border border-slate-200 hover:border-brand-cyan shadow-lg rounded-full flex items-center justify-center text-brand-teal active:scale-90 transition-all duration-200 cursor-pointer select-none"
           aria-label="Next slide"
         >
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
           </svg>
         </button>
