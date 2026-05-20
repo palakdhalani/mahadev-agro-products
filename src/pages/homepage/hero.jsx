@@ -148,7 +148,7 @@ const Hero = () => {
 
       {/* 4 Overlapping Info Cards Section */}
       <div className="relative container mx-auto px-4 sm:px-6  z-30 -mt-16 sm:-mt-20 pb-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 h-[320px] bg-white border border-slate-200 rounded-2xl shadow-xl divide-y md:divide-y-0 md:divide-x divide-slate-100 overflow-hidden">
+        <div className="grid grid-cols-1 md:grid-cols-4 h-auto md:h-[320px] bg-white border border-slate-200 rounded-2xl shadow-xl divide-y md:divide-y-0 md:divide-x divide-slate-100 overflow-hidden">
           {infoCards.map((card, index) => (
             <div
               key={index}

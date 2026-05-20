@@ -134,7 +134,7 @@ const DealsSection = () => {
                     </div>
 
                     {/* Right Card: High-Fidelity Single Deal Image (Now slightly smaller: lg:col-span-5) */}
-                    <div className="lg:col-span-5 bg-white rounded-2xl p-4 shadow-lg border border-slate-100 overflow-hidden z-90 w-full flex items-center justify-center">
+                    <div className="lg:col-span-5 bg-white rounded-2xl p-4 shadow-lg border border-slate-100 overflow-hidden z-10 w-full flex items-center justify-center">
                         <div className="relative w-full overflow-hidden rounded-xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/11] group bg-slate-100">
                             <img
                                 key={`image-${activeSlide}`}

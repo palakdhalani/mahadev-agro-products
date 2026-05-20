@@ -4,7 +4,7 @@ const VideoSection = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <section className="bg-white py-40 sm:py-40 overflow-hidden font-sans">
+    <section className="bg-white py-20 lg:py-40 overflow-hidden font-sans">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
